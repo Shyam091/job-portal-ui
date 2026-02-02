@@ -1,0 +1,115 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 30px;
+    background-color: #0033a0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    border-bottom: 2px solid #ffcc00;
+}
+
+/* Auth Buttons */
+.auth-buttons a {
+    margin-left: 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login {
+    color: white;
+}
+
+.register {
+    background-color: white;
+    color: #0033a0;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #0033a0, #005ce6);
+    color: white;
+    height: 60vh;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 250px;
+    padding: 12px;
+    margin: 6px;
+    border: none;
+    border-radius: 4px;
+}
+
+.search-box button {
+    padding: 12px 24px;
+    margin: 6px;
+    background-color: #ffcc00;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #ffd633;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #0033a0;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
