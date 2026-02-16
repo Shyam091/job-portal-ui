@@ -1,0 +1,175 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 30px;
+    background-color: #0033a0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    border-bottom: 2px solid #ffcc00;
+}
+
+/* Auth Buttons */
+.auth-buttons a {
+    margin-left: 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login {
+    color: white;
+}
+
+.register {
+    background-color: white;
+    color: #0033a0;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #0033a0, #005ce6);
+    color: white;
+    height: 60vh;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 250px;
+    padding: 12px;
+    margin: 6px;
+    border: none;
+    border-radius: 4px;
+}
+
+.search-box button {
+    padding: 12px 24px;
+    margin: 6px;
+    background-color: #ffcc00;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #ffd633;
+}
+
+.footer {
+    background-color: #0033a0;
+    color: rgb(244, 239, 239);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+.job-form-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.job-form-section h2 {
+    margin-bottom: 20px;
+}
+
+#jobForm input,
+#jobForm textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#jobForm button {
+    padding: 10px 20px;
+    background-color: #0033a0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+.job-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.job-card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    width: 300px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.edit-btn {
+    background-color: #ffcc00;
+    border: none;
+    padding: 6px 10px;
+}
+
+.delete-btn {
+    background-color: crimson;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+}
